@@ -1,11 +1,12 @@
 ---
 title: Practical information
 permalink: /practical.html
-notice: ""
 ---
 ## Venue
 
-The workshop will take place on the campus of the Université de Poitiers, France. Building and room: TBC.
+The workshop will take place on the campus of the Université de Poitiers, France. Building and room: INSPE.
+
+TBC.
 
 ## Registration desk
 
