@@ -17,7 +17,7 @@ notice: >-
   Confirmed (listed in order of acceptance):
 
 
-  - Dr Dominique **Laniel**, University of Edinburgh, United Kingdom
+  - Dr Dominique Laniel, University of Edinburgh, United Kingdom
 
   - Dr Maxim Bykov, Goethe University Frankfurt, Germany
 
@@ -30,6 +30,10 @@ notice: >-
   - Dr Florian Trybel, Linköping University, Sweden
 
   - Prof. Natalia Dubrovinskaia, University of Bayreuth, Germany
+
+  - Prof. Chris Pickard, University of Cambridge, United Kingdom
+
+  - Dr Timoty Strobel, Washington Carnegie, USA
 
   - Dr Sylvain Pitié, IC2MP CNRS, France
 
